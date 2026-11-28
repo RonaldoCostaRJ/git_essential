@@ -1,0 +1,13 @@
+git init
+git status (informa em qual branch está.)
+git add (adicionar para "staged area" de mudanças)
+git commit
+git init (iniciar um projeto)
+git commit ( -m commitar)
+git push
+git pull
+git clone (baixar repositório)
+git checkout -b (Mudar de branch)
+git checkout .
+git stash
+git stash apply
